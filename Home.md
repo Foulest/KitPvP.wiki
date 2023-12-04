@@ -13,7 +13,7 @@ Welcome to the KitPvP Wiki, your comprehensive guide to utilizing and understand
 KitPvP is a versatile Spigot plugin tailored for the KitPvP game mode, providing an immersive PvP experience. It features unique kits, an integrated economy, and various PvP enhancements, each designed to elevate the gameplay on Minecraft servers.
 
 ### Explore Key Features
-Discover the full range of KitPvP's features, including customizable kits, advanced player statistics, and economy integration, by visiting the [Features](https://github.com/Foulest/KitPvP#features) section of the README.
+Discover the full range of KitPvP's features, including customizable kits, advanced player statistics, and economy integration, by visiting the [Features section](https://github.com/Foulest/KitPvP#features) of the README.
 
 ### Getting Help
 For support, queries, or discussions related to KitPvP, please feel free to reach out through the [Issues section](https://github.com/Foulest/KitPvP/issues) on GitHub. Your feedback and questions are invaluable for the continuous improvement of KitPvP.
