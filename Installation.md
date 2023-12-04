@@ -45,4 +45,4 @@ To set the server's spawn point:
 
 ### Troubleshooting
 - Confirm your server is running the correct version of Spigot and check for plugin conflicts.
-- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues section](https://github.com/Foulest/KitPvP/issues).
+- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues](https://github.com/Foulest/KitPvP/issues) section.
