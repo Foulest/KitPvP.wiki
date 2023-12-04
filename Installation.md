@@ -41,7 +41,7 @@ To set the server's spawn point:
 
 ### Verifying the Installation
 - Test the plugin's functionality responsibly, ideally in a controlled environment. The `kitpvp` command in-game provides additional options and commands.
-- Monitor the server console or logs for any startup messages or potential issues involving KitPvP.
+- Monitor the server console or logs for startup messages or potential KitPvP issues.
 
 ### Troubleshooting
 - Confirm your server is running the correct version of Spigot and check for plugin conflicts.
