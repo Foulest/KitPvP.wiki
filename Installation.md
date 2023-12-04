@@ -1,5 +1,5 @@
 ## Installation
-This guide will help you install Vulture. Follow these steps to get started:
+This guide will help you install KitPvP. Follow these steps to get started:
 
 ### Prerequisites
 - Ensure that your Minecraft server runs on Spigot version 1.8.8 or 1.8.9. KitPvP is designed for these versions. If you need to download a compatible version of Spigot, we recommend visiting [PaperMC](https://papermc.io/downloads/all). Select `1.8.8` and download the latest build; KitPvP is compatible with `1.8.8` and `1.8.9`.
