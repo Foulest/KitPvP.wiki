@@ -74,7 +74,7 @@ Customize KitPvP's behavior and features through the `settings.yml` file located
 This configuration file offers extensive customization options to tailor the KitPvP experience to your server's unique needs. Be sure to handle sensitive information, such as database credentials, with care.
 
 ### Updating KitPvP
-Keep your server up-to-date with the latest versions of KitPvP by visiting the [Releases page](https://github.com/Foulest/KitPvP/releases). Regular updates provide new features, bug fixes, and optimizations.
+Keep your server up-to-date with the latest versions of KitPvP by visiting the [Releases](https://github.com/Foulest/KitPvP/releases) page. Regular updates provide new features, bug fixes, and optimizations.
 
 ### Seeking Help
-For support, questions, or to report bugs, please use the [Issues section](https://github.com/Foulest/KitPvP/issues) on GitHub. Community feedback is essential for the ongoing development and improvement of KitPvP.
+For support, questions, or to report bugs, please use the [Issues](https://github.com/Foulest/KitPvP/issues) section on GitHub. Community feedback is essential for the ongoing development and improvement of KitPvP.
