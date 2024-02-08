@@ -10,9 +10,9 @@ This guide will help you install KitPvP. Follow these steps to get started:
 
 ### Install the Dependencies
 Before installing KitPvP, ensure the following dependencies are installed on your server:
-- [PlaceholderAPI](https://spigotmc.org/resources/placeholderapi.6245)
 - [WorldEdit 6.1.9](https://dev.bukkit.org/projects/worldedit/files/2597538)
 - [WorldGuard 6.1](https://dev.bukkit.org/projects/worldguard/files/881691)
+- [PlaceholderAPI](https://spigotmc.org/resources/placeholderapi.6245) *(optional)*
 
 ### Define WorldGuard Regions
 For optimal gameplay and safety, configure your WorldGuard regions as follows:
