@@ -4,8 +4,6 @@ Welcome to the KitPvP Wiki, your comprehensive guide to utilizing and understand
 
 ### Quick Navigation
 - [Installation Guide](https://github.com/Foulest/KitPvP/wiki/Installation): Step-by-step instructions on installing KitPvP on your server.
-- [Usage Instructions](https://github.com/Foulest/KitPvP/wiki/Usage): Detailed information on how to use KitPvP, including command usage and features.
-- [Permissions Breakdown](https://github.com/Foulest/KitPvP/wiki/Permissions): An exhaustive list of permissions required for each command in KitPvP and how to assign them.
 - [Contribution Guidelines](https://github.com/Foulest/KitPvP/wiki/Contribution-Guidelines): How to contribute to the KitPvP project, including coding standards and pull request procedures.
 - [Disclaimer and Legal Information](https://github.com/Foulest/KitPvP/wiki/Disclaimer): Important information regarding the legal use and limitations of the KitPvP plugin.
 
