@@ -25,19 +25,14 @@ For optimal gameplay and safety, configure your WorldGuard regions as follows:
 ### Install the Plugin
 1. Navigate to your Minecraft server's root directory.
 2. Locate or create the `plugins` folder.
-3. Place the downloaded `KitPvP.jar` file into the `plugins` folder.
+3. Place the downloaded `KitPvP-X.X.X.jar` file into the `plugins` folder.
 
 ### Start Your Server
 - Start your Minecraft server. KitPvP will initialize automatically. Verify its presence by typing `plugins` into the console.
 
 ### Initial Configuration
-- After starting your server with KitPvP for the first time, a `settings.yml` configuration file will be generated in the `plugins/KitPvP` folder.
-- Customize this file to suit your server's requirements. Apply changes with `kitpvp reload` in the console.
-
-### Set the Spawnpoint
-To set the server's spawn point:
-1. Use the command `/setspawn` at your desired spawn location.
-2. By default, the spawn is set to coordinates `0.5, 64.0, 0.5`.
+- After starting your server with KitPvP for the first time, a `config.yml` configuration file will be generated in the `plugins/KitPvP` folder.
+- Customize this file to suit your server's requirements. Apply changes with `kitpvp reload` in the console or in-game.
 
 ### Verifying the Installation
 - Test the plugin's functionality responsibly, ideally in a controlled environment. The `kitpvp` command in-game provides additional options and commands.
@@ -45,4 +40,4 @@ To set the server's spawn point:
 
 ### Troubleshooting
 - Confirm your server is running the correct version of Spigot and check for plugin conflicts.
-- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues section](https://github.com/Foulest/KitPvP/issues).
+- For further issues, consult the server logs for detailed error messages and seek support by opening an issue in the [Issues section](https://github.com/Foulest/KitPvP/issues).
